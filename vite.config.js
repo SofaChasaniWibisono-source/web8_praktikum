@@ -5,9 +5,10 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/P8_web_proto/',
+  base: '/P8_web/',
   plugins: [react(),
   tailwindcss()],
 })
+
 
 
